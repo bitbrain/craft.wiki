@@ -4,4 +4,8 @@ Welcome to the official craft wiki. Here you can find all information about Craf
 
 # How it works
 
+TODO
+
 # Gamedevs united
+
+TODO
