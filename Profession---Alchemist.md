@@ -4,7 +4,16 @@ Fire, water, earth and air. Those elements are elementary for the Alchemist. You
 
 # Item list
 
+### Level 1
 |Icon|Name|Materials
 |---|---|---|
+|[[ - | height = 100px ]]|Air|-|
+|[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_water.png | height = 100px ]]|Water|-|
+|[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_dust.png | height = 100px ]]|Dust|-|
 |[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_acid_1.png | height = 100px ]]|Weak acid|Water, Dust|
+|[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_sulfur.png | height = 100px ]]|Sulfur|Weak acid, Air|
+
+### Level 2
+|Icon|Name|Materials
+|---|---|---|
 |[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_acid_2.png | height = 100px ]]|Acid|Weak acid, Sulfur|
