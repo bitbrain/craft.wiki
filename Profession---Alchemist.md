@@ -7,8 +7,8 @@ Fire, water, earth and air. Those elements are elementary for the Alchemist. You
 ### Level 1
 |Icon|Name|Materials
 |---|---|---|
-|[[ - | height = 100px ]]|Fire|-|
-|[[ - | height = 100px ]]|Air|-|
+|[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_fire.png | height = 100px ]]|Fire|-|
+|[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_air.png | height = 100px ]]|Air|-|
 |[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_water.png | height = 100px ]]|Water|-|
 |[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_dust.png | height = 100px ]]|Earth|-|
 |[[ https://raw.githubusercontent.com/bitbrain-gaming/craft/master/android/assets/images/icons/ico_acid_1.png | height = 100px ]]|Weak acid|Water, Earth|
